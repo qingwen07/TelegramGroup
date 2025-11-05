@@ -1157,6 +1157,7 @@
 *   Nicegram Dev:[https://t.me/nicegramdev](https://t.me/nicegramdev)
 *   捷报 News:[https://t.me/JieBaoNews](https://t.me/JieBaoNews)
 *   PagerMaid-Modify Update:[https://t.me/PagerMaid_Modify](https://t.me/PagerMaid_Modify)
+*   网盘资源分享平台:[https://t.me/panshareme](https://t.me//panshareme)
 
 ###### 翻墙[](https://congcong0806.github.io/2018/04/24/Telegram/#%E7%BF%BB%E5%A2%99-1)
 
