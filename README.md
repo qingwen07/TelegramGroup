@@ -1671,6 +1671,9 @@
 
 ###### 其他[](https://congcong0806.github.io/2018/04/24/Telegram/#%E5%85%B6%E4%BB%96-1)
 
+*   每日塔羅 Fortune Daily（繁中・每日免費抽牌、自我覺察）:[https://t.me/fortune_daily](https://t.me/fortune_daily)
+*   Fortune Daily Tarot（English・Daily Tarot & Reflection）:[https://t.me/fortune_daily_en](https://t.me/fortune_daily_en)
+*   Fortune Daily Tarô（Português・Tarô Diário）:[https://t.me/fortune_daily_pt](https://t.me/fortune_daily_pt)
 *   频道 / 群组 / 机器人分享:[https://t.me/hao123f](https://t.me/hao123f)
 *   Animated Stickers:[https://t.me/AnimatedStickers](https://t.me/AnimatedStickers)
 *   Animated Emojis:[https://t.me/AnimatedEmojis](https://t.me/AnimatedEmojis)
@@ -2274,6 +2277,7 @@
 
 ###### 其他[](https://congcong0806.github.io/2018/04/24/Telegram/#%E5%85%B6%E4%BB%96-2)
 
+*   [每日塔羅專員](https://t.me/fortune_dailybot) 繁體中文塔羅抽牌與三張牌陣解讀機器人（支援免費翻第一張牌）
 *   [聪聪 Bot](https://t.me/congcongx_bot) Telegram 知识 / 中文汉化，机场推荐，SS/SSR 下载，数码荔枝优惠劵，少数派 Power+ 2.0 优惠劵，Office 365 靠谱拼车，正版软件折扣…
 *   [这个我知道](https://t.me/keyword_reply_bot) 本机器人能够自动回复关键词对应的内容
 *   [这个我删了 Bot](https://t.me/keyworddel_bot) 自动删除’推广 / 广告 / 菠菜’等等消息
