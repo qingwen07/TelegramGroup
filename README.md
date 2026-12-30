@@ -2285,6 +2285,7 @@
 *   [超级索引](https://t.me/hao1234bot) Telegram 中文群组频道搜索机器人
 *   [TGCN - 群组频道狐](https://t.me/zh_groups_bot) Telegram 中文群组频道搜索机器人
 *   [超级搜索](https://t.me/So1234Bot) Telegram 中文群组频道搜索机器人
+*   [秒搜](https://t.me/miao6bot?start=seo) Telegram 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源 [官网](https://miao6bot.cc/)
 *   [新频道群组导航](https://t.me/groups_cnbot) 新频道群组导航
 *   [Translate Father](https://t.me/TranslateFather_bot) 翻译消息
 *   [Yandex.Translate](https://t.me/YTranslateBot) 翻译消息
